@@ -1,2 +1,7 @@
 torch
 torchvision
+opencv-python
+transformers
+matplotlib
+pillow
+requests
