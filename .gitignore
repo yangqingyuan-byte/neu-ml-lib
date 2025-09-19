@@ -9,6 +9,9 @@
 # 允许 .gitignore 文件本身
 !.gitignore
 
+# 忽略 data 目录
+data/
+
 # 忽略常见的系统文件和目录
 .DS_Store
 Thumbs.db
